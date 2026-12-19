@@ -6,7 +6,6 @@
 [![CI](https://github.com/EZONE42/battery-v2g-degradation-optimizer/actions/workflows/ci.yml/badge.svg)](https://github.com/EZONE42/battery-v2g-degradation-optimizer/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.11%2B-blue)
 ![Solver](https://img.shields.io/badge/LP-SciPy%20HiGHS-green)
-![Tests](https://img.shields.io/badge/tests-37%20passed-brightgreen)
 
 **질문** — 출퇴근 사이 하루 12시간 넘게 서 있는 통근버스 배터리로 전기를 팔면(V2G) 돈이 되는가?
 
@@ -143,7 +142,7 @@ k_cyc = 0.844·[DoD²·(T/308.15)³·C^0.5]^0.458 · f_cyc(T)            q_cyc �
 
 ## 4. 검증
 
-`pytest` 37개가 CI에서 매번 돈다.
+`pytest` 41개가 CI에서 매번 돈다.
 
 - **회귀**: v5 기준 모델(2026-10-21) 결과를 그대로 재현 — A 2.350 · B 1.927 · C 1.978 · D 1.927억, C안 손익 분해 149.2 − 120.4 − 67.6 = −38.8원
 - **물리 제약**: 계절별 대표일 × 운영안마다 에너지 수지 잔차 < 10⁻⁶ kWh, SOC 범위, 하루 주기, 충전기 1기 동시 사용 금지
@@ -156,6 +155,8 @@ k_cyc = 0.844·[DoD²·(T/308.15)³·C^0.5]^0.458 · f_cyc(T)            q_cyc �
 ## 5. 실행
 
 ```bash
+git clone https://github.com/EZONE42/battery-v2g-degradation-optimizer.git
+cd battery-v2g-degradation-optimizer
 pip install -r requirements.txt
 python -m v2g_optimizer all            # 보정 재현 + 5개 운영안 + SOC 하한 + 손익분기 + 민감도 + 그림 (약 3분)
 
