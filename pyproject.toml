@@ -38,8 +38,8 @@ dev = [
 v2g-optimizer = "v2g_optimizer.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/EZONE42/v2g-degradation-optimizer"
-Repository = "https://github.com/EZONE42/v2g-degradation-optimizer.git"
+Homepage = "https://github.com/EZONE42/battery-v2g-degradation-optimizer"
+Repository = "https://github.com/EZONE42/battery-v2g-degradation-optimizer.git"
 
 [tool.setuptools.packages.find]
 include = ["v2g_optimizer*"]
