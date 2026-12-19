@@ -3,7 +3,7 @@
 > **열화를 비용으로 넣은 전기 통근버스 V2G 스케줄링·경제성 모델**
 > 현대 일렉시티 2층 전기버스(NCM 384 kWh) 20대 · 지역 차고지 ↔ SK하이닉스 이천캠퍼스 통근 노선
 
-[![CI](https://github.com/EZONE42/v2g-degradation-optimizer/actions/workflows/ci.yml/badge.svg)](https://github.com/EZONE42/v2g-degradation-optimizer/actions/workflows/ci.yml)
+[![CI](https://github.com/EZONE42/battery-v2g-degradation-optimizer/actions/workflows/ci.yml/badge.svg)](https://github.com/EZONE42/battery-v2g-degradation-optimizer/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.11%2B-blue)
 ![Solver](https://img.shields.io/badge/LP-SciPy%20HiGHS-green)
 ![Tests](https://img.shields.io/badge/tests-37%20passed-brightgreen)
