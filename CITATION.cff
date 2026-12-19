@@ -6,8 +6,8 @@ authors:
 title: "V2G Degradation Optimizer: Battery Aging-Aware V2G Economic Optimization Model for Electric Commuter Buses"
 version: 2.0.0
 date-released: 2026-10-21
-url: "https://github.com/EZONE42/v2g-degradation-optimizer"
-repository-code: "https://github.com/EZONE42/v2g-degradation-optimizer"
+url: "https://github.com/EZONE42/battery-v2g-degradation-optimizer"
+repository-code: "https://github.com/EZONE42/battery-v2g-degradation-optimizer"
 keywords:
   - "electric vehicle"
   - "vehicle-to-grid"
